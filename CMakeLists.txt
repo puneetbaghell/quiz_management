@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(QuizManagementSystem)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(quiz_console src/main.cpp)
+add_executable(quiz_server src/server.cpp)

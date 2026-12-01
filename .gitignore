@@ -1,0 +1,6 @@
+build/
+*.exe
+quiz_server
+*.zip
+.vscode/
+.idea/
